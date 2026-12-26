@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=2F32DE&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Bilal+Rouane;Student+%40+1337+%7C+42+Network+%F0%9F%8E%93;C+%7C+Python+%7C+Frontend+Development;Building+things+from+scratch+%F0%9F%9A%80" alt="Typing SVG" />
 
 
-<img src="./profile.svg" alt="Bilal Rouane — Live Terminal Profile Card" width="850"/>
+<!-- <img src="./profile.svg" alt="Bilal Rouane — Live Terminal Profile Card" width="850"/> -->
 
 <br><br/>
 
@@ -26,7 +26,8 @@ Studying at **1337**, part of the global **42 Network** — building projects wi
 
 <div align="center">
 
-[![brouane's 42 stats](https://badge.mediaplus.ma/darkblue/brouane)](https://github.com/oakoudad/badge42)
+<!-- [![brouane's 42 stats](https://badge.mediaplus.ma/darkblue/brouane)](https://github.com/oakoudad/badge42) -->
+[![42 badge](https://flexinette.com/b/dYhqZWpR6C3sLz)](https://flexinette.com)
 
 </div>
 

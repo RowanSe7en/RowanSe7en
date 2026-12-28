@@ -14,37 +14,37 @@
  <rect x="1" y="1" width="998" height="163" rx="12" class="card"/>
  <text x="25" y="31" class="title">04 / LANGUAGES</text>
  <rect x="24" y="61" width="952" height="12" rx="4" fill="#30363d"/>
- <rect x="24" y="61" width="426.5949007481798"
-    height="12" fill="#0e4429"/><rect x="450.5949007481798" y="61" width="142.54483784651995"
-    height="12" fill="#006d32"/><rect x="593.1397385946998" y="61" width="100.19577939732852"
-    height="12" fill="#26a641"/><rect x="693.3355179920284" y="61" width="100.00784610718587"
-    height="12" fill="#39d353"/><rect x="793.3433640992142" y="61" width="85.23714374420112"
-    height="12" fill="#0e4429"/><rect x="878.5805078434154" y="61" width="69.48064585019534"
-    height="12" fill="#006d32"/><rect x="948.0611536936108" y="61" width="14.773265089668515"
-    height="12" fill="#26a641"/><rect x="962.8344187832793" y="61" width="13.165581216720895"
+ <rect x="24" y="61" width="420.6741814829005"
+    height="12" fill="#0e4429"/><rect x="444.6741814829005" y="61" width="140.56645515576622"
+    height="12" fill="#006d32"/><rect x="585.2406366386667" y="61" width="98.80516014628496"
+    height="12" fill="#26a641"/><rect x="684.0457967849517" y="61" width="98.61983518608152"
+    height="12" fill="#39d353"/><rect x="782.6656319710332" y="61" width="97.26696297659635"
+    height="12" fill="#0e4429"/><rect x="879.9325949476296" y="61" width="68.51632255957979"
+    height="12" fill="#006d32"/><rect x="948.4489175072093" y="61" width="14.568226644356411"
+    height="12" fill="#26a641"/><rect x="963.0171441515657" y="61" width="12.982855848434196"
     height="12" fill="#39d353"/>
  <circle cx="25" cy="99" r="4"
       fill="#0e4429"/>
     <text x="37" y="103" fill="#e6edf3" font-size="11">Python</text>
-    <text x="235" y="103" text-anchor="end" class="muted">44.8%</text><circle cx="263" cy="99" r="4"
+    <text x="235" y="103" text-anchor="end" class="muted">44.2%</text><circle cx="263" cy="99" r="4"
       fill="#006d32"/>
     <text x="275" y="103" fill="#e6edf3" font-size="11">C</text>
-    <text x="473" y="103" text-anchor="end" class="muted">15.0%</text><circle cx="501" cy="99" r="4"
+    <text x="473" y="103" text-anchor="end" class="muted">14.8%</text><circle cx="501" cy="99" r="4"
       fill="#26a641"/>
     <text x="513" y="103" fill="#e6edf3" font-size="11">Shell</text>
-    <text x="711" y="103" text-anchor="end" class="muted">10.5%</text><circle cx="739" cy="99" r="4"
+    <text x="711" y="103" text-anchor="end" class="muted">10.4%</text><circle cx="739" cy="99" r="4"
       fill="#39d353"/>
     <text x="751" y="103" fill="#e6edf3" font-size="11">PHP</text>
-    <text x="949" y="103" text-anchor="end" class="muted">10.5%</text><circle cx="25" cy="126" r="4"
+    <text x="949" y="103" text-anchor="end" class="muted">10.4%</text><circle cx="25" cy="126" r="4"
       fill="#0e4429"/>
     <text x="37" y="130" fill="#e6edf3" font-size="11">JavaScript</text>
-    <text x="235" y="130" text-anchor="end" class="muted">9.0%</text><circle cx="263" cy="126" r="4"
+    <text x="235" y="130" text-anchor="end" class="muted">10.2%</text><circle cx="263" cy="126" r="4"
       fill="#006d32"/>
     <text x="275" y="130" fill="#e6edf3" font-size="11">CSS</text>
-    <text x="473" y="130" text-anchor="end" class="muted">7.3%</text><circle cx="501" cy="126" r="4"
+    <text x="473" y="130" text-anchor="end" class="muted">7.2%</text><circle cx="501" cy="126" r="4"
       fill="#26a641"/>
     <text x="513" y="130" fill="#e6edf3" font-size="11">Makefile</text>
-    <text x="711" y="130" text-anchor="end" class="muted">1.6%</text><circle cx="739" cy="126" r="4"
+    <text x="711" y="130" text-anchor="end" class="muted">1.5%</text><circle cx="739" cy="126" r="4"
       fill="#39d353"/>
     <text x="751" y="130" fill="#e6edf3" font-size="11">HTML</text>
     <text x="949" y="130" text-anchor="end" class="muted">1.4%</text>

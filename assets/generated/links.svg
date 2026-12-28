@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000"
+ height="150" viewBox="0 0 1000 150">
+ <defs>
+  <style>
+   text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+   .title { fill:#e6edf3; font-size:18px; font-weight:700; }
+   .muted { fill:#8b949e; font-size:11px; }
+   .label { fill:#8b949e; font-size:10px; }
+   .value { fill:#e6edf3; font-size:23px; font-weight:700; }
+   .card { fill:#161b22; stroke:#30363d; }
+  </style>
+ </defs>
+ 
+ <rect x="1" y="1" width="998" height="148" rx="12" class="card"/>
+ <text x="25" y="29" class="title">07 / FIND ME</text>
+ <a href="https://github.com/RowanSe7en">
+    <rect x="25" y="53" width="450" height="32" rx="6"
+      class="card"/>
+    <text x="39" y="74" fill="#39d353"
+      font-size="11" font-weight="700">GITHUB</text>
+    <text x="455" y="74" text-anchor="end"
+      class="muted">↗</text>
+  </a><a href="https://www.linkedin.com/in/bilal-rouane-01aa3a372/">
+    <rect x="505" y="53" width="450" height="32" rx="6"
+      class="card"/>
+    <text x="519" y="74" fill="#39d353"
+      font-size="11" font-weight="700">LINKEDIN</text>
+    <text x="935" y="74" text-anchor="end"
+      class="muted">↗</text>
+  </a><a href="mailto:bilal.rouane702@gmail.com">
+    <rect x="25" y="96" width="450" height="32" rx="6"
+      class="card"/>
+    <text x="39" y="117" fill="#39d353"
+      font-size="11" font-weight="700">EMAIL</text>
+    <text x="455" y="117" text-anchor="end"
+      class="muted">↗</text>
+  </a><a href="https://www.1337.ma/">
+    <rect x="505" y="96" width="450" height="32" rx="6"
+      class="card"/>
+    <text x="519" y="117" fill="#39d353"
+      font-size="11" font-weight="700">1337 / 42 NETWORK</text>
+    <text x="935" y="117" text-anchor="end"
+      class="muted">↗</text>
+  </a>
+
+</svg>

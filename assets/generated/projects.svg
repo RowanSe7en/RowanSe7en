@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000"
+ height="225" viewBox="0 0 1000 225">
+ <defs>
+  <style>
+   text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+   .title { fill:#e6edf3; font-size:18px; font-weight:700; }
+   .muted { fill:#8b949e; font-size:11px; }
+   .label { fill:#8b949e; font-size:10px; }
+   .value { fill:#e6edf3; font-size:23px; font-weight:700; }
+   .card { fill:#161b22; stroke:#30363d; }
+  </style>
+ </defs>
+ 
+ <rect x="1" y="1" width="998" height="223" rx="12" class="card"/>
+ <text x="25" y="29" class="title">06 / SELECTED REPOSITORIES</text>
+ <a href="https://github.com/RowanSe7en/04P_Kleenex">
+   <rect x="22" y="48" width="465" height="70" rx="8"
+     class="card"/>
+   <text x="39" y="73" fill="#39d353"
+     font-size="13" font-weight="700">04P_Kleenex</text>
+   <text x="39" y="93" class="muted">Disk-space cleanup utility for 1337/42 Ubuntu PCs. Safely </text>
+   <text x="457" y="74" text-anchor="end"
+     fill="#e6edf3" font-size="11">★ 10</text>
+  </a><a href="https://github.com/RowanSe7en/RowanSe7en">
+   <rect x="512" y="48" width="465" height="70" rx="8"
+     class="card"/>
+   <text x="529" y="73" fill="#39d353"
+     font-size="13" font-weight="700">RowanSe7en</text>
+   <text x="529" y="93" class="muted">No description provided.</text>
+   <text x="947" y="74" text-anchor="end"
+     fill="#e6edf3" font-size="11">★ 0</text>
+  </a><a href="https://github.com/RowanSe7en/1337_RAG_Against_The_Machine">
+   <rect x="22" y="131" width="465" height="70" rx="8"
+     class="card"/>
+   <text x="39" y="156" fill="#39d353"
+     font-size="13" font-weight="700">1337_RAG_Against_The_Machine</text>
+   <text x="39" y="176" class="muted">No description provided.</text>
+   <text x="457" y="157" text-anchor="end"
+     fill="#e6edf3" font-size="11">★ 0</text>
+  </a><a href="https://github.com/RowanSe7en/06P_RedTooth">
+   <rect x="512" y="131" width="465" height="70" rx="8"
+     class="card"/>
+   <text x="529" y="156" fill="#39d353"
+     font-size="13" font-weight="700">06P_RedTooth</text>
+   <text x="529" y="176" class="muted">No description provided.</text>
+   <text x="947" y="157" text-anchor="end"
+     fill="#e6edf3" font-size="11">★ 0</text>
+  </a>
+
+</svg>

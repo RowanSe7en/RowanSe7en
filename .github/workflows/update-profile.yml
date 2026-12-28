@@ -1,0 +1,48 @@
+name: Update contribution-square profile
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - "scripts/**"
+      - "package.json"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Generate profile cards
+        run: npm run generate
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+
+      - name: Commit updated cards
+        run: |
+          if [[ -n "$(git status --porcelain assets/generated)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/generated
+            git commit -m "chore: update profile cards"
+            git push
+          else
+            echo "Profile cards are already up-to-date."
+          fi

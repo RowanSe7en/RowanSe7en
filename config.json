@@ -1,0 +1,39 @@
+{
+  "username": "RowanSe7en",
+  "displayName": "Bilal Rouane",
+  "tagline": "Student @ 1337 | 42 Network",
+  "location": "Morocco",
+  "bio": "Studying at 1337, part of the global 42 Network — building projects with C and Python, exploring low-level and systems-oriented programming, and sharpening my frontend skills with JavaScript. Comfortable on Linux, and I enjoy building things from scratch rather than relying on shortcuts.",
+  "theme": "dark",
+  "style": "pixel",
+  "photo": "github",
+  "stack": [
+    "C",
+    "C++",
+    "Python",
+    "Java",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "PHP",
+    "MySQL",
+    "Linux",
+    "Git",
+    "Photoshop"
+  ],
+  "featuredRepos": [],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/bilal-rouane-01aa3a372/",
+    "email": "bilal.rouane702@gmail.com",
+    "school": "https://www.1337.ma/",
+    "github": "https://github.com/RowanSe7en"
+  },
+  "typingLines": [
+    "Hi 👋, I'm Bilal Rouane",
+    "Student @ 1337 | 42 Network 🎓",
+    "C | Python | Frontend Development",
+    "Building things from scratch 🚀"
+  ],
+  "intraBadge": "https://flexinette.com/b/dYhqZWpR6C3sLz"
+}

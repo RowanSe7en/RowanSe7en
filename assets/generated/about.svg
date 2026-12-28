@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000"
+ height="150" viewBox="0 0 1000 150">
+ <defs>
+  <style>
+   text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+   .title { fill:#e6edf3; font-size:18px; font-weight:700; }
+   .muted { fill:#8b949e; font-size:11px; }
+   .label { fill:#8b949e; font-size:10px; }
+   .value { fill:#e6edf3; font-size:23px; font-weight:700; }
+   .card { fill:#161b22; stroke:#30363d; }
+  </style>
+ </defs>
+ 
+ <rect x="1" y="1" width="998" height="148" rx="12" class="card"/>
+ <text x="25" y="35" class="title">01 / ABOUT</text>
+ <path d="M34 55 V124" stroke="#26a641" stroke-width="2"
+   stroke-dasharray="4 5">
+  <animate attributeName="stroke-dashoffset" from="70" to="0"
+    dur="1.4s" fill="freeze"/>
+ </path>
+ 
+  <rect x="49" y="52" width="9" height="9" rx="2"
+    fill="#26a641">
+   <animate attributeName="opacity" values="0;1" dur=".4s"
+     begin="0.3s" fill="freeze"/>
+  </rect>
+  <text x="70" y="61" fill="#e6edf3" font-size="13"
+    opacity="0">Studying at 1337, part of the global 42 Network — building
+   <animate attributeName="opacity" from="0" to="1"
+     begin="0.3s" dur=".4s" fill="freeze"/>
+  </text>
+  <rect x="49" y="79" width="9" height="9" rx="2"
+    fill="#26a641">
+   <animate attributeName="opacity" values="0;1" dur=".4s"
+     begin="0.6499999999999999s" fill="freeze"/>
+  </rect>
+  <text x="70" y="88" fill="#e6edf3" font-size="13"
+    opacity="0">projects with C and Python, exploring low-level and
+   <animate attributeName="opacity" from="0" to="1"
+     begin="0.6499999999999999s" dur=".4s" fill="freeze"/>
+  </text>
+  <rect x="49" y="106" width="9" height="9" rx="2"
+    fill="#26a641">
+   <animate attributeName="opacity" values="0;1" dur=".4s"
+     begin="1s" fill="freeze"/>
+  </rect>
+  <text x="70" y="115" fill="#e6edf3" font-size="13"
+    opacity="0">systems-oriented programming, and sharpening my frontend
+   <animate attributeName="opacity" from="0" to="1"
+     begin="1s" dur=".4s" fill="freeze"/>
+  </text>
+
+</svg>

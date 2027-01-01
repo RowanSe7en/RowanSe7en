@@ -1,30 +1,23 @@
-<!--
-  Generated profile README.
-  Edit config.json, then run: npm install && npm run generate
-  Generated SVG cards live in assets/generated/.
--->
-
 <div align="center">
-  <img src="assets/generated/header.svg" width="100%" alt="Bilal Rouane profile header" />
-  <br />
-  <img src="assets/generated/about.svg" width="100%" alt="About Bilal Rouane" />
-  <br />
+  <img src="assets/generated/header.svg" width="100%" alt="Bilal Rouane, Student at 1337 | 42 Network" />
+  <img src="assets/generated/grid-about.svg" width="100%" alt="About Bilal Rouane" />
   <img src="assets/generated/stack.svg" width="100%" alt="Languages and tools" />
-  <br />
-  <img src="assets/generated/stats.svg" width="100%" alt="GitHub statistics" />
-  <br />
-  <img src="assets/generated/languages.svg" width="100%" alt="Repository language distribution" />
-  <br />
-  <img src="assets/generated/streak.svg" width="100%" alt="GitHub contribution calendar" />
-  <br />
-  <img src="assets/generated/projects.svg" width="100%" alt="Featured repositories" />
-  <br />
-  <img src="assets/generated/links.svg" width="100%" alt="Social and profile links" />
-  <br />
-  <img src="assets/generated/footer.svg" width="100%" alt="Profile footer" />
+  <img src="assets/generated/streak.svg" width="100%" alt="GitHub contribution city" />
+  <img src="assets/generated/projects.svg" width="100%" alt="Repositories" />
+  <!-- projects:start -->
+  <a href="https://github.com/RowanSe7en/01P_ParCheesy"><img src="assets/generated/project-1.svg" width="100%" alt="01P_ParCheesy" /></a>
+  <a href="https://github.com/RowanSe7en/03P_FoodLynk-Website"><img src="assets/generated/project-2.svg" width="100%" alt="03P_FoodLynk-Website" /></a>
+  <a href="https://github.com/RowanSe7en/02P_Tic-Tac-Toe"><img src="assets/generated/project-3.svg" width="100%" alt="02P_Tic-Tac-Toe" /></a>
+  <a href="https://github.com/RowanSe7en/1337_A-MAZE-ING"><img src="assets/generated/project-4.svg" width="100%" alt="1337_A-MAZE-ING" /></a>
+  <!-- projects:end -->
+  <img src="assets/generated/links.svg" width="100%" alt="Find me" />
+  <!-- links:start -->
+  <a href="https://github.com/RowanSe7en"><img src="assets/generated/link-github.svg" width="24%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/bilal-rouane-01aa3a372/"><img src="assets/generated/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="mailto:bilal.rouane702@gmail.com"><img src="assets/generated/link-email.svg" width="24%" alt="Email" /></a>
+  <a href="https://www.1337.ma/"><img src="assets/generated/link-school.svg" width="24%" alt="1337 School" /></a>
+  <!-- links:end -->
+  <img src="assets/generated/footer.svg" width="100%" alt="Everything up-to-date" />
   <br /><br />
-  <a href="https://flexinette.com">
-    <img src="https://flexinette.com/b/dYhqZWpR6C3sLz"
-      alt="1337 Intra Cadet Level badge" />
-  </a>
+  <a href="https://flexinette.com"><img src="https://flexinette.com/b/dYhqZWpR6C3sLz" alt="42 badge"></a>
 </div>

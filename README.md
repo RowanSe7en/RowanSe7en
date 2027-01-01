@@ -1,6 +1,8 @@
+
 <div align="center">
   <img src="assets/generated/header.svg" width="100%" alt="Bilal Rouane, Student at 1337 | 42 Network" />
   <img src="assets/generated/grid-about.svg" width="100%" alt="About Bilal Rouane" />
+  <a href="https://flexinette.com"><img src="assets/generated/intra-badge.svg" width="100%" alt="42 intra card for brouane at 1337: level progress, rank, campus and coalition" /></a>
   <img src="assets/generated/stack.svg" width="100%" alt="Languages and tools" />
   <img src="assets/generated/streak.svg" width="100%" alt="GitHub contribution city" />
   <img src="assets/generated/projects.svg" width="100%" alt="Repositories" />
@@ -18,6 +20,4 @@
   <a href="https://www.1337.ma/"><img src="assets/generated/link-school.svg" width="24%" alt="1337 School" /></a>
   <!-- links:end -->
   <img src="assets/generated/footer.svg" width="100%" alt="Everything up-to-date" />
-  <br /><br />
-  <a href="https://flexinette.com"><img src="https://flexinette.com/b/dYhqZWpR6C3sLz" alt="42 badge"></a>
 </div>

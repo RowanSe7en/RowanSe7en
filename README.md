@@ -3,7 +3,14 @@
   <img src="assets/generated/header.svg" width="100%" alt="Bilal Rouane, Student at 1337 | 42 Network" />
   <img src="assets/generated/grid-about.svg" width="100%" alt="About Bilal Rouane" />
   <a href="https://flexinette.com"><img src="assets/generated/intra-badge.svg" width="100%" alt="42 intra card for brouane at 1337: level progress, rank, campus and coalition" /></a>
+  <img src="assets/generated/education.svg" width="100%" alt="Schools and education" />
+  <!-- education:start -->
+  <a href="https://1337.ma/"><img src="assets/generated/school-1.svg" width="32%" alt="1337" /></a>
+  <a href="https://um6p.ma/fr/ecole-1337"><img src="assets/generated/school-2.svg" width="32%" alt="École 1337 / UM6P" /></a>
+  <a href="https://www.42network.org/campus/1337-rabat/"><img src="assets/generated/school-3.svg" width="32%" alt="42 Network — 1337 Rabat" /></a>
+  <!-- education:end -->
   <img src="assets/generated/stack.svg" width="100%" alt="Languages and tools" />
+  <img src="assets/generated/skills.svg" width="100%" alt="Self-assessed skill proficiency: Python, C, PHP, HTML5 and MySQL 90%; C++, JavaScript, Docker and CSS3 70%; Java 50%; React 40%" />
   <img src="assets/generated/streak.svg" width="100%" alt="GitHub contribution city" />
   <img src="assets/generated/projects.svg" width="100%" alt="Repositories" />
   <!-- projects:start -->
@@ -14,10 +21,11 @@
   <!-- projects:end -->
   <img src="assets/generated/links.svg" width="100%" alt="Find me" />
   <!-- links:start -->
-  <a href="https://github.com/RowanSe7en"><img src="assets/generated/link-github.svg" width="24%" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/bilal-rouane-01aa3a372/"><img src="assets/generated/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-  <a href="mailto:bilal.rouane702@gmail.com"><img src="assets/generated/link-email.svg" width="24%" alt="Email" /></a>
-  <a href="https://www.1337.ma/"><img src="assets/generated/link-school.svg" width="24%" alt="1337 School" /></a>
+  <a href="https://github.com/RowanSe7en"><img src="assets/generated/link-github.svg" width="49%" alt="GitHub: github.com/RowanSe7en" /></a>
+  <a href="https://www.linkedin.com/in/bilal-rouane-01aa3a372/"><img src="assets/generated/link-linkedin.svg" width="49%" alt="LinkedIn: in/bilal-rouane-01aa3a372" /></a>
+  <a href="mailto:bilal.rouane702@gmail.com"><img src="assets/generated/link-email.svg" width="49%" alt="Email: bilal.rouane702@gmail.com" /></a>
+  <a href="tel:+212624522889"><img src="assets/generated/link-phone.svg" width="49%" alt="Phone: +212 624522889" /></a>
+  <!-- <p>Phone: <code>+212 624522889</code></p> -->
   <!-- links:end -->
   <img src="assets/generated/footer.svg" width="100%" alt="Everything up-to-date" />
 </div>

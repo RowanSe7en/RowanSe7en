@@ -15,7 +15,7 @@
 <defs><clipPath id="bounds"><rect x="0" y="0" width="1000" height="70" fill="#fff" rx="18"/></clipPath></defs>
 <g clip-path="url(#bounds)">
 <rect x="0" y="0" width="1000" height="70" fill="#000000"/>
-<rect x="28" y="27" width="14" height="14" fill="#ff3b30" rx="3"/><text x="54" y="42" font-size="24" fill="#f5f5f5" font-weight="700">Find me</text><text x="175.5" y="42" font-size="16" fill="#a3a3a3" font-weight="400">cat ~/links</text>
+<rect x="28" y="27" width="14" height="14" fill="#ff3b30" rx="3"/><text x="54" y="42" font-size="24" fill="#f5f5f5" font-weight="700">Find me</text><text x="175.5" y="42" font-size="16" fill="#a3a3a3" font-weight="400">cat ~/contact</text>
 </g>
 <rect x="1" y="1" width="998" height="68" fill="none" rx="17" stroke="#2a1214" stroke-width="2"/>
 </svg>
